@@ -79,7 +79,7 @@
 		<widget source="session.Event_Now" render="Label" position="70,154" size="250,30" font="lack_lcd;24" halign="center" transparent="1" zPosition="1">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget source="session.CurrentService" pixmap="background.png" render="Pixmap" position="0,0" size="400,240" />
+		<!--widget source="session.CurrentService" pixmap="background.png" render="Pixmap" position="0,0" size="400,240" /-->
 		
 		<panel name="MyRecordingPanel" />
 		<panel name="MyIconMainPanel" />
